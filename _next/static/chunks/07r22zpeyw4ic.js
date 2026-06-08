@@ -7481,12 +7481,12 @@
                         children: "Token",
                       }),
                       (0, e.jsx)("a", {
-                        href: "https://x.com/FWC26_Eth",
+                        href: "https://x.com/worldcupethcoin",
                         className: "transition-colors hover:text-gold",
                         children: "X",
                       }),
                       (0, e.jsx)("a", {
-                        href: "https://t.me/FWC26Eth",
+                        href: "https://t.me/worldcupcoin_Portal",
                         className: "transition-colors hover:text-gold",
                         children: "Telegram",
                       }),
@@ -10100,8 +10100,8 @@
     let n = [
       {
         label: "Telegram",
-        handle: "t.me/FWC26Eth",
-        href: "https://t.me/FWC26Eth",
+        handle: "t.me/worldcupcoin_Portal",
+        href: "https://t.me/worldcupcoin_Portal",
         icon: (0, e.jsx)("svg", {
           viewBox: "0 0 24 24",
           fill: "currentColor",
@@ -10114,8 +10114,8 @@
       },
       {
         label: "Twitter / X",
-        handle: "@FWC26_Eth",
-        href: "https://x.com/FWC26_Eth",
+        handle: "@worldcupethcoin",
+        href: "https://x.com/worldcupethcoin",
         icon: (0, e.jsx)("svg", {
           viewBox: "0 0 24 24",
           fill: "currentColor",
@@ -10418,7 +10418,7 @@
                       children: "BUY $WORLDCUP",
                     }),
                     (0, e.jsx)(r.default, {
-                      href: "https://t.me/FWC26Eth",
+                      href: "https://t.me/worldcupcoin_Portal",
                       variant: "green",
                       children: "Join Community",
                     }),
